@@ -43,7 +43,7 @@ p { margin: 4px 0; color: #94a3b8; }
 </head>
 <body>
 <div class="card">
-<h1>Observable app, shipped by a pipeline</h1>
+<h1>Observable app, version two</h1>
 <p>CI/CD builds it, Kubernetes runs it, Prometheus watches it.</p>
 <div class="row">
 <span class="k">Version</span><span>__VERSION__</span>
